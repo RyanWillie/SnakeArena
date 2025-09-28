@@ -1,7 +1,4 @@
 //! Include the major components
-#include "engine/engine.hpp"
-#include "io/terminal.hpp"
-#include "metrics/logger.hpp"
 
 #include <stdio.h>
 int main(void) {
